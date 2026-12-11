@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111B19">
   <title>Apex Field Lab | Strength &amp; Athletic Performance Coaching in Raleigh, NC</title>
   <meta name="description" content="Custom strength, speed, and injury-prevention coaching for athletes and active adults in Raleigh, NC. Book a free 30-minute movement assessment with Coach Marcus Vance, CSCS.">
   <meta name="robots" content="index, follow">
@@ -16,12 +17,12 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2312263A'/%3E%3Cpath d='M8 24L16 7l8 17h-4.2l-3.8-8.4L12.2 24H8z' fill='%23FFFFFF'/%3E%3Crect x='13' y='19' width='6' height='3' fill='%23C84B28'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111B19'/%3E%3Cpath d='M8 24L16 7l8 17h-4.2l-3.8-8.4L12.2 24H8z' fill='%23FFFFFF'/%3E%3Crect x='13' y='19' width='6' height='3' fill='%231448A6'/%3E%3C/svg%3E">
 
-  <!-- Typography: Barlow Condensed (Athletic Editorial) + Plus Jakarta Sans (Clean UI/Body) -->
+  <!-- Typography: Barlow Condensed (Athletic Editorial) + Barlow (Lab UI & Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 
@@ -33,8 +34,13 @@
     "name": "Apex Field Lab",
     "description": "Strength, speed, and athletic durability coaching for youth athletes, runners, and active adults in Raleigh, NC.",
     "url": "https://rubyphan712.github.io/fitness-coach-ux-demo/",
+    "image": [
+      "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=900&q=80"
+    ],
     "telephone": "+1-919-555-0148",
     "priceRange": "$$",
+    "areaServed": "Raleigh, NC",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "418 West Hargett St, Suite B",
@@ -71,12 +77,15 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Apex Field Lab Home">
-        <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
-          <rect width="32" height="32" rx="4" fill="#12263A"/>
+        <svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="4" fill="#111B19"/>
           <path d="M8 24L16 7l8 17h-4.2l-3.8-8.4L12.2 24H8z" fill="#FFFFFF"/>
-          <rect x="13" y="19" width="6" height="3" fill="#C84B28"/>
+          <rect x="13" y="19" width="6" height="3" fill="#1448A6"/>
         </svg>
-        <span class="brand-name">Apex Field Lab</span>
+        <span class="brand-text">
+          <span class="brand-name">Apex Field Lab</span>
+          <span class="brand-city">Raleigh, NC</span>
+        </span>
       </a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
@@ -87,7 +96,7 @@
       <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
         <ul class="nav-list">
           <li><a href="#programs">Programs</a></li>
-          <li><a href="#process">How It Works</a></li>
+          <li><a href="#process">Method</a></li>
           <li><a href="#results">Results</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
@@ -101,26 +110,27 @@
     <section id="top" class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="location-line">Raleigh, NC — Strength &amp; Athletic Performance</p>
-          <h1>Build game-day speed, strength, and durability.</h1>
+          <p class="hero-location">418 West Hargett St, Downtown Raleigh</p>
+          <h1>Train for game-day speed, strength, and durability.</h1>
           <p class="hero-lead">
-            Individualized coaching for competitive athletes and active adults. Every program starts with a 30-minute movement and force assessment so you train for measurable progress—not random soreness.
+            Coach Marcus Vance works one-on-one and in small groups with Raleigh athletes and active adults. Every plan opens with a free 30-minute movement screen so your lifts and sprints build measurable capacity.
           </p>
           <div class="hero-actions">
-            <a href="#assessment" class="btn btn-primary btn-lg">Book Free 30-Min Assessment</a>
-            <a href="#results" class="btn btn-outline btn-lg">View Athlete Results</a>
+            <a href="#assessment" class="btn btn-primary btn-lg">Book Free Assessment</a>
+            <a href="#results" class="btn btn-outline btn-lg">See Athlete Results</a>
           </div>
+
           <dl class="hero-credentials" aria-label="Coaching credentials">
             <div>
-              <dt>Certification</dt>
+              <dt>Credential</dt>
               <dd>NSCA CSCS</dd>
             </div>
             <div>
-              <dt>Local Athletes Coached</dt>
-              <dd>140+ in Raleigh</dd>
+              <dt>Raleigh Athletes Coached</dt>
+              <dd>140+ local clients</dd>
             </div>
             <div>
-              <dt>Client Rating</dt>
+              <dt>Verified Rating</dt>
               <dd>4.9 / 5 (86 reviews)</dd>
             </div>
           </dl>
@@ -135,33 +145,39 @@
               height="900"
               fetchpriority="high"
             >
-            <figcaption class="availability-tag">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span>4 assessment spots open this week</span>
+            <figcaption class="hero-caption">
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <path d="M16 2v4M8 2v4M3 10h18"/>
+              </svg>
+              <span>4 assessment slots open this week. Studio hours Monday through Saturday.</span>
             </figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- Measurable Outcomes Band -->
-    <section class="proof-band" aria-label="Measured athlete outcomes">
-      <div class="container proof-grid">
-        <div class="proof-item">
-          <p class="proof-value">+3.8 in</p>
-          <p class="proof-label">Average vertical jump gain across 12-week blocks</p>
-        </div>
-        <div class="proof-item">
-          <p class="proof-value">-0.24 s</p>
-          <p class="proof-label">Average 40-yard dash improvement for field athletes</p>
-        </div>
-        <div class="proof-item">
-          <p class="proof-value">94%</p>
-          <p class="proof-label">Athletes completing their full season injury-free</p>
-        </div>
-        <div class="proof-item">
-          <p class="proof-value">100%</p>
-          <p class="proof-label">Custom programming built from your baseline screen</p>
+    <!-- Measurable Outcomes Ledger -->
+    <section class="outcomes-ledger" aria-labelledby="outcomes-heading">
+      <div class="container">
+        <h2 id="outcomes-heading" class="sr-only">Measured athlete outcomes</h2>
+        <div class="outcomes-grid">
+          <div class="outcome-cell">
+            <p class="outcome-value">+3.8 in</p>
+            <p class="outcome-label">Average vertical jump gain across 12-week blocks</p>
+          </div>
+          <div class="outcome-cell">
+            <p class="outcome-value">-0.24 s</p>
+            <p class="outcome-label">Average 40-yard dash drop for field athletes</p>
+          </div>
+          <div class="outcome-cell">
+            <p class="outcome-value">94%</p>
+            <p class="outcome-label">Athletes finishing their full season injury-free</p>
+          </div>
+          <div class="outcome-cell">
+            <p class="outcome-value">100%</p>
+            <p class="outcome-label">Training loads set from your baseline screen</p>
+          </div>
         </div>
       </div>
     </section>
@@ -169,70 +185,117 @@
     <!-- Programs -->
     <section id="programs" class="section">
       <div class="container">
-        <div class="section-header">
-          <h2>Coaching programs built around your schedule and season</h2>
-          <p class="section-intro">
-            No cookie-cutter templates or crowded bootcamps. Choose the level of hands-on coaching that matches your goals and timeline.
-          </p>
+        <div class="section-header-row">
+          <div class="section-header">
+            <h2>Coaching tracks built around your season</h2>
+            <p class="section-intro">
+              Compare coaching formats below. Filter by what matters most right now, then select a track to carry it straight into your booking request.
+            </p>
+          </div>
+
+          <div class="goal-filter" role="group" aria-label="Filter coaching tracks by goal">
+            <button type="button" class="filter-pill is-active" data-goal-filter="all" aria-pressed="true">All tracks</button>
+            <button type="button" class="filter-pill" data-goal-filter="1-on-1 Athletic Performance" aria-pressed="false">Peak speed &amp; rehab</button>
+            <button type="button" class="filter-pill" data-goal-filter="Small-Group Speed & Strength" aria-pressed="false">Team energy &amp; strength</button>
+            <button type="button" class="filter-pill" data-goal-filter="Remote Hybrid Coaching" aria-pressed="false">Travel &amp; own gym</button>
+          </div>
         </div>
 
+        <p id="filter-status" class="sr-only" aria-live="polite"></p>
+
         <div class="programs-grid">
-          <article class="program-card program-featured">
+          <article class="program-card program-featured" data-program-name="1-on-1 Athletic Performance">
             <div class="program-top">
-              <p class="program-tag">Most Popular</p>
+              <p class="program-tag">Highest Coach Access</p>
               <h3>1-on-1 Athletic Performance</h3>
-              <p class="program-fit">For competitive youth, collegiate, and adult athletes targeting peak speed, power, or return-to-play.</p>
+              <p class="program-fit">For competitive youth, collegiate, and adult athletes chasing top speed, power, or return-to-play.</p>
             </div>
             <div class="program-body">
-              <p class="program-price"><strong>$295</strong> <span>/ month starting</span></p>
+              <p class="program-price"><strong>$295</strong> <span>per month starting</span></p>
               <ul class="program-features">
-                <li>2 or 3 private 60-minute turf and strength sessions weekly</li>
-                <li>Laser sprint timing and jump testing every 4 weeks</li>
-                <li>Mobility and tendon durability work tailored to your sport</li>
-                <li>Direct coach messaging for game-week recovery adjustments</li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Two or three private 60-minute turf and strength sessions weekly</span>
+                </li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Laser sprint timing and jump testing every four weeks</span>
+                </li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Mobility and tendon capacity work matched to your sport</span>
+                </li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Direct coach messaging for game-week recovery adjustments</span>
+                </li>
               </ul>
               <button type="button" class="btn btn-primary btn-block" data-select-program="1-on-1 Athletic Performance">
-                Start With Free Assessment
+                Choose 1-on-1 Performance
               </button>
             </div>
           </article>
 
-          <article class="program-card">
+          <article class="program-card" data-program-name="Small-Group Speed & Strength">
             <div class="program-top">
-              <p class="program-tag">Max 4 Athletes</p>
+              <p class="program-tag">Capped at 4 Athletes</p>
               <h3>Small-Group Speed &amp; Strength</h3>
-              <p class="program-fit">For high school athletes and active adults who thrive on energy while still getting individualized loads.</p>
+              <p class="program-fit">For high school athletes and active adults who push harder in a focused group with custom weights.</p>
             </div>
             <div class="program-body">
-              <p class="program-price"><strong>$185</strong> <span>/ month</span></p>
+              <p class="program-price"><strong>$185</strong> <span>per month</span></p>
               <ul class="program-features">
-                <li>Up to 3 coached small-group sessions per week</li>
-                <li>Personal training log and weight targets—never generic circuits</li>
-                <li>Sprint mechanics, deceleration, and barbell fundamentals</li>
-                <li>Flexible morning and after-school time slots</li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Up to three coached small-group sessions each week</span>
+                </li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Personal training log and weight targets, never generic circuits</span>
+                </li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Sprint mechanics, deceleration, and barbell fundamentals</span>
+                </li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Early morning and after-school time blocks</span>
+                </li>
               </ul>
               <button type="button" class="btn btn-secondary btn-block" data-select-program="Small-Group Speed & Strength">
-                Reserve Assessment Spot
+                Choose Small-Group Training
               </button>
             </div>
           </article>
 
-          <article class="program-card">
+          <article class="program-card" data-program-name="Remote Hybrid Coaching">
             <div class="program-top">
               <p class="program-tag">Train Anywhere</p>
               <h3>Remote Hybrid Coaching</h3>
-              <p class="program-fit">For runners, busy professionals, and traveling athletes who want structured progression in their own gym.</p>
+              <p class="program-fit">For distance runners, working parents, and traveling athletes training inside their own gym.</p>
             </div>
             <div class="program-body">
-              <p class="program-price"><strong>$145</strong> <span>/ month</span></p>
+              <p class="program-price"><strong>$145</strong> <span>per month</span></p>
               <ul class="program-features">
-                <li>Custom 4-week training blocks updated to your equipment</li>
-                <li>Weekly video form review with annotated coach feedback</li>
-                <li>Monthly 1-on-1 check-in call and load recalibration</li>
-                <li>Optional in-person testing sessions at our Raleigh studio</li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Custom four-week blocks built for the gear you actually have</span>
+                </li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Weekly lift and running-form video notes from Coach Marcus</span>
+                </li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Monthly one-on-one video call to adjust loads and mileage</span>
+                </li>
+                <li>
+                  <svg class="feature-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                  <span>Optional in-person testing sessions at our Raleigh lab</span>
+                </li>
               </ul>
               <button type="button" class="btn btn-secondary btn-block" data-select-program="Remote Hybrid Coaching">
-                Apply for Remote Coaching
+                Choose Remote Hybrid
               </button>
             </div>
           </article>
@@ -240,36 +303,36 @@
       </div>
     </section>
 
-    <!-- How It Works (True 3-step sequence) -->
+    <!-- Method (True 3-step onboarding sequence) -->
     <section id="process" class="section section-surface">
       <div class="container">
         <div class="section-header">
-          <h2>How we turn a baseline screen into real performance</h2>
+          <h2>Three steps from baseline screen to measurable gains</h2>
           <p class="section-intro">
-            Every new client follows the same clear three-step onboarding so there is zero guesswork from day one.
+            Every client follows the same structured onboarding so your first session sets an exact starting benchmark.
           </p>
         </div>
 
-        <ol class="process-list">
+        <ol class="process-sequence">
           <li class="process-step">
-            <span class="step-num" aria-hidden="true">1</span>
-            <h3>30-Minute Movement Assessment</h3>
+            <span class="step-index" aria-hidden="true">01</span>
+            <h3>Run a 30-minute movement screen</h3>
             <p>
-              We test joint range of motion, single-leg stability, sprint mechanics, and current strength baseline—free of charge, with zero sales pressure.
+              We measure joint range of motion, single-leg balance, sprint mechanics, and current strength baseline free of charge and with zero sales pitch.
             </p>
           </li>
           <li class="process-step">
-            <span class="step-num" aria-hidden="true">2</span>
-            <h3>Custom 12-Week Training Block</h3>
+            <span class="step-index" aria-hidden="true">02</span>
+            <h3>Lock in a 12-week roadmap</h3>
             <p>
-              You receive a written roadmap tied to your upcoming season, race date, or strength goals, built around your recovery capacity and weekly schedule.
+              Walk out with a written plan built around your upcoming tryouts, race calendar, or work schedule, scaled to how fast you recover.
             </p>
           </li>
           <li class="process-step">
-            <span class="step-num" aria-hidden="true">3</span>
-            <h3>Monthly Testing &amp; Progression</h3>
+            <span class="step-index" aria-hidden="true">03</span>
+            <h3>Re-test every four weeks</h3>
             <p>
-              Every four weeks we re-test speed, power, and pain-free movement metrics so you see concrete proof of what is working and adjust fast.
+              We re-time sprints, check jump height, and verify pain-free movement each month so your weights and drills keep moving forward.
             </p>
           </li>
         </ol>
@@ -287,44 +350,50 @@
               width="900"
               height="1200"
               loading="lazy"
+              decoding="async"
             >
           </div>
           <div class="coach-bio">
             <h2>Coached by Marcus Vance, CSCS</h2>
             <p>
-              Over the past nine years in Raleigh, I have coached varsity soccer and basketball players, marathoners, and working parents rebuilding strength after injury. My background combines Collegiate Strength &amp; Conditioning (NSCA CSCS) with practical biomechanics—meaning we respect your joints while still training hard enough to get results.
+              Over the past nine years in Raleigh, I have trained varsity soccer and basketball players, marathoners, and working parents rebuilding strength after injury. My work pairs Collegiate Strength &amp; Conditioning (NSCA CSCS) with practical biomechanics, pushing performance while protecting your joints.
             </p>
             <p>
-              Good coaching is simple to follow and measured by real outcomes: faster first-step acceleration, stronger lifts, and fewer weeks sidelined by preventable strains.
+              Good coaching shows up in numbers you can feel on the field: quicker first-step acceleration, stronger lifts, and entire seasons spent playing instead of rehabbing.
             </p>
+            <ul class="coach-capabilities">
+              <li>Laser timing gates for 10-yard and 40-yard splits</li>
+              <li>Force-plate vertical jump and left-right symmetry checks</li>
+              <li>Direct coordination with local Raleigh physical therapists</li>
+            </ul>
           </div>
         </div>
 
         <div class="stories-block">
           <h3 class="stories-heading">Recent client outcomes in Raleigh</h3>
-          <div class="stories-grid">
-            <article class="story-card">
-              <p class="story-metric">Dropped 0.28s off 40-yard dash</p>
+          <div class="stories-ledger">
+            <article class="story-entry">
+              <p class="story-metric">-0.28s 40-yard dash</p>
               <blockquote>
-                “Before Apex, I was lifting heavy on my own but still felt slow in the second half. Twelve weeks of sprint mechanics and posterior-chain work made me noticeably quicker on the wing—and my hamstring tightness disappeared.”
+                “Before Apex, I was lifting heavy on my own yet still felt sluggish in the second half. Twelve weeks of sprint mechanics and posterior-chain work made me noticeably faster on the wing, and my hamstring tightness went away.”
               </blockquote>
-              <p class="story-author"><strong>Jordan K.</strong> — Varsity Soccer Midfielder, Raleigh</p>
+              <p class="story-author"><strong>Jordan K.</strong>, Varsity Soccer Midfielder in Raleigh</p>
             </article>
 
-            <article class="story-card">
-              <p class="story-metric">Pain-free half marathon PR (-9 min)</p>
+            <article class="story-entry">
+              <p class="story-metric">-9 min half marathon PR</p>
               <blockquote>
-                “I came in with nagging runner’s knee that forced me to skip two races. Marcus spotted an ankle and hip asymmetry in the first 15 minutes. Six months later I ran my fastest half marathon with zero knee pain.”
+                “I came in with nagging runner’s knee after skipping two races. Marcus caught an ankle and hip asymmetry in the first 15 minutes. Six months later I ran my fastest half marathon completely pain-free.”
               </blockquote>
-              <p class="story-author"><strong>Hannah M.</strong> — Distance Runner &amp; Architect</p>
+              <p class="story-author"><strong>Hannah M.</strong>, Distance Runner and Architect</p>
             </article>
 
-            <article class="story-card">
-              <p class="story-metric">+65 lb trap bar deadlift in 16 weeks</p>
+            <article class="story-entry">
+              <p class="story-metric">+65 lb trap bar deadlift</p>
               <blockquote>
-                “At 41 with two kids and a demanding job, I needed a coach who respected my time. Two focused sessions a week got me stronger than I was in college, and the scheduling is effortless.”
+                “At 41 with two kids and a demanding job, I needed a coach who respected my schedule. Two focused sessions a week got me stronger than I was in college.”
               </blockquote>
-              <p class="story-author"><strong>David R.</strong> — Business Owner, Downtown Raleigh</p>
+              <p class="story-author"><strong>David R.</strong>, Business Owner in Downtown Raleigh</p>
             </article>
           </div>
         </div>
@@ -337,56 +406,133 @@
         <div class="assessment-copy">
           <h2>Book your free 30-minute movement assessment</h2>
           <p class="assessment-lead">
-            Come by the studio in Raleigh (or jump on a video screen for remote coaching). You will walk away with a clear breakdown of your strengths, movement bottlenecks, and a realistic 12-week plan.
+            Visit the turf studio in Downtown Raleigh or schedule a live video screen for remote coaching. You leave with a clear breakdown of your movement findings and a realistic 12-week plan.
           </p>
           <ul class="assessment-checklist">
-            <li>Zero obligation or high-pressure sales pitch</li>
-            <li>Same-day written summary of your movement findings</li>
-            <li>Response within one business day to confirm your slot</li>
+            <li>
+              <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Zero obligation or high-pressure sales pitch</span>
+            </li>
+            <li>
+              <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Same-day written summary of your baseline screen</span>
+            </li>
+            <li>
+              <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Open studio times emailed within one business day</span>
+            </li>
           </ul>
+
           <div class="studio-details">
             <p><strong>Studio:</strong> 418 West Hargett St, Suite B, Raleigh, NC 27603</p>
-            <p><strong>Hours:</strong> Mon–Fri 6:00 AM–7:30 PM, Sat 7:30 AM–1:00 PM</p>
+            <p><strong>Hours:</strong> Mon to Fri 6:00 AM to 7:30 PM, Sat 7:30 AM to 1:00 PM</p>
+            <p><strong>Phone:</strong> (919) 555-0148</p>
           </div>
         </div>
 
         <div class="form-panel">
+          <div id="selected-program-banner" class="selected-banner" hidden>
+            <span class="selected-banner-label">Selected track:</span>
+            <strong id="selected-program-name"></strong>
+          </div>
+
           <form id="assessment-form" novalidate>
-            <div class="form-field">
-              <label for="full-name">Full name</label>
-              <input type="text" id="full-name" name="fullName" autocomplete="name" required placeholder="Alex Morgan">
-              <p class="field-error" id="error-full-name" role="alert"></p>
+            <p class="form-required-legend">Required fields are marked with <span aria-hidden="true">*</span></p>
+
+            <div id="form-error-summary" class="error-summary" role="alert" aria-labelledby="error-summary-title" tabindex="-1" hidden>
+              <div class="error-summary-head">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="12" y1="8" x2="12" y2="12"/>
+                  <line x1="12" y1="16" x2="12.01" y2="16"/>
+                </svg>
+                <h3 id="error-summary-title">Fix the following before booking</h3>
+              </div>
+              <ul id="error-summary-list"></ul>
             </div>
 
             <div class="form-field">
-              <label for="email">Email address</label>
-              <input type="email" id="email" name="email" autocomplete="email" required placeholder="alex@example.com">
-              <p class="field-error" id="error-email" role="alert"></p>
+              <label for="full-name">Full name <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="hint-full-name error-full-name"
+                placeholder="Jordan Taylor"
+              >
+              <p class="field-hint" id="hint-full-name">First and last name so Coach Marcus knows who is checking in.</p>
+              <p class="field-error" id="error-full-name" aria-live="polite"></p>
             </div>
 
             <div class="form-field">
-              <label for="program">Program you are interested in</label>
-              <select id="program" name="program">
-                <option value="Not sure yet — recommend after assessment">Not sure yet — recommend after assessment</option>
-                <option value="1-on-1 Athletic Performance">1-on-1 Athletic Performance</option>
-                <option value="Small-Group Speed & Strength">Small-Group Speed &amp; Strength</option>
-                <option value="Remote Hybrid Coaching">Remote Hybrid Coaching</option>
-              </select>
+              <label for="email">Email address <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                inputmode="email"
+                required
+                aria-required="true"
+                aria-describedby="hint-email error-email"
+                placeholder="jordan@example.com"
+              >
+              <p class="field-hint" id="hint-email">We send available 30-minute windows here within one business day.</p>
+              <p class="field-error" id="error-email" aria-live="polite"></p>
+            </div>
+
+            <div class="form-row-split">
+              <div class="form-field">
+                <label for="program">Coaching track</label>
+                <select id="program" name="program">
+                  <option value="Recommend after assessment">Recommend after assessment</option>
+                  <option value="1-on-1 Athletic Performance">1-on-1 Athletic Performance</option>
+                  <option value="Small-Group Speed & Strength">Small-Group Speed &amp; Strength</option>
+                  <option value="Remote Hybrid Coaching">Remote Hybrid Coaching</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="time-window">Preferred session window</label>
+                <select id="time-window" name="timeWindow">
+                  <option value="Any open slot">Any open slot</option>
+                  <option value="Early morning (6:00–9:00 AM)">Early morning (6:00–9:00 AM)</option>
+                  <option value="Midday (11:00 AM–2:00 PM)">Midday (11:00 AM–2:00 PM)</option>
+                  <option value="After school / Evening (3:30–7:30 PM)">After school / Evening</option>
+                  <option value="Saturday morning">Saturday morning</option>
+                </select>
+              </div>
             </div>
 
             <div class="form-field">
               <label for="goal">Primary goal or upcoming season (optional)</label>
-              <textarea id="goal" name="goal" rows="3" placeholder="e.g., Improve sprint speed before fall soccer tryouts, or rebuild knee strength for running."></textarea>
+              <textarea
+                id="goal"
+                name="goal"
+                rows="3"
+                aria-describedby="hint-goal"
+                placeholder="Fall soccer tryouts, marathon prep, or knee rebuild"
+              ></textarea>
+              <p class="field-hint" id="hint-goal">Include any sport, target race date, or past injury history.</p>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-lg btn-block">Request Free Assessment</button>
-            <p class="form-note">Your details are only used to schedule your assessment. No spam lists.</p>
+            <button type="submit" id="submit-assessment-btn" class="btn btn-primary btn-lg btn-block">Book Free Assessment</button>
+            <p class="form-note">Used solely to schedule your assessment. Never shared or added to a mailing list.</p>
           </form>
 
-          <div id="form-success" class="form-success" hidden tabindex="-1">
-            <h3>Assessment request received</h3>
+          <div id="form-success" class="form-success" hidden tabindex="-1" role="status">
+            <div class="success-heading-row">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M8.5 12.5l2.5 2.5 5-5"/>
+              </svg>
+              <h3>Free assessment requested</h3>
+            </div>
             <p id="success-message"></p>
-            <button type="button" id="reset-form-btn" class="btn btn-outline">Submit another request</button>
+            <button type="button" id="reset-form-btn" class="btn btn-outline">Book for someone else</button>
           </div>
         </div>
       </div>
@@ -401,30 +547,50 @@
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>Do I need to be an experienced athlete to start?</summary>
+            <summary>
+              <span>Do I need to be an experienced athlete to start?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </summary>
             <p>
-              No. About half of our clients are competitive youth or college athletes, and the other half are active adults who want to move better, get stronger, and stay pain-free. Your program is scaled to your exact starting point.
+              No. About half of our roster consists of competitive youth or college athletes, and the other half are active adults rebuilding strength and pain-free mobility. Your weights, sprint drills, and volume start right where your body is today.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary>What happens during the free 30-minute assessment?</summary>
+            <summary>
+              <span>What happens during the free 30-minute assessment?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </summary>
             <p>
-              We spend 10 minutes discussing your goals and injury history, followed by 20 minutes of low-impact movement, balance, and mobility checks. Wear normal athletic clothes and sneakers—you will not be put through an exhausting workout.
+              We spend 10 minutes reviewing your goals and injury history, followed by 20 minutes of low-impact joint mobility, balance, and movement checks. Wear normal athletic clothes and sneakers; you will not be put through a grueling workout.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary>Can you work around a past knee, shoulder, or back injury?</summary>
+            <summary>
+              <span>Can you program around a past knee, shoulder, or back injury?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </summary>
             <p>
-              Yes. We regularly bridge the gap between physical therapy discharge and full-speed training. If you are currently seeing a PT, we are happy to coordinate directly with them.
+              Yes. We regularly bridge the gap between physical therapy discharge and full-speed play. If you are currently seeing a PT in the Raleigh area, we coordinate exercises and load progressions directly with them.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary>Are there long-term annual contracts?</summary>
+            <summary>
+              <span>Are there long-term annual contracts?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </summary>
             <p>
-              No annual lock-ins. All coaching plans run month-to-month with 14 days’ notice if your season or schedule changes.
+              No annual lock-ins. All coaching tracks run month-to-month with 14 days’ notice if your travel, off-season, or work calendar changes.
             </p>
           </details>
         </div>
@@ -438,13 +604,13 @@
         <p class="footer-brand">Apex Field Lab</p>
         <p class="footer-meta">418 West Hargett St, Suite B, Raleigh, NC 27603</p>
       </div>
-      <div class="footer-links">
+      <nav class="footer-links" aria-label="Footer navigation">
         <a href="#programs">Programs</a>
-        <a href="#process">How It Works</a>
+        <a href="#process">Method</a>
         <a href="#results">Results</a>
         <a href="#assessment">Free Assessment</a>
-      </div>
-      <p class="footer-credit">Custom UX, responsive &amp; SEO demonstration built for GitHub Pages.</p>
+      </nav>
+      <p class="footer-credit">Mon to Fri 6:00 AM to 7:30 PM, Sat 7:30 AM to 1:00 PM</p>
     </div>
   </footer>
 
@@ -452,9 +618,9 @@
   <div id="mobile-sticky-cta" class="mobile-sticky-cta" aria-label="Quick booking action">
     <div class="mobile-sticky-text">
       <strong>Free 30-Min Assessment</strong>
-      <span>4 spots open this week</span>
+      <span>4 studio slots open this week</span>
     </div>
-    <a href="#assessment" class="btn btn-primary">Book Now</a>
+    <a href="#assessment" class="btn btn-primary">Book Free Assessment</a>
   </div>
 
   <script src="script.js" defer></script>
